@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VDW — Verifiable Distributed Work</title>
+  <meta name="description" content="VDW (Verifiable Distributed Work) — a new paradigm of Proof of Work based on deterministic sorting and verifiable computation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #0b0e14;
+      color: #e6e6eb;
+      line-height: 1.6;
+    }
+    header {
+      padding: 5rem 1.5rem 3rem;
+      text-align: center;
+      background: radial-gradient(circle at top, #1b1f2a, #0b0e14);
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      max-width: 720px;
+      margin: 0 auto;
+      color: #b4b6c4;
+    }
+    section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 2rem;
+    }
+    .card {
+      background: #141826;
+      border-radius: 16px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .muted { color: #9aa0b4; }
+    footer {
+      text-align: center;
+      padding: 3rem 1.5rem;
+      color: #7d839c;
+      border-top: 1px solid #1f2333;
+    }
+    a {
+      color: #7aa2ff;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body><header>
+  <h1>VDW</h1>
+  <p><strong>Verifiable Distributed Work</strong><br/>A deterministic, memory-oriented reinterpretation of Proof of Work.</p>
+</header><section>
+  <div class="card">
+    <h2>What is VDW?</h2>
+    <p class="muted">
+      VDW is a conceptual framework for Proof of Work where miners compete by producing
+      <strong>verifiable structured computation</strong> instead of solving meaningless hash puzzles.
+      The core idea is simple: <em>work must be provable, reproducible, and non-shortcuttable</em>.
+    </p>
+  </div>  <div class="card">
+    <h2>Core Insight</h2>
+    <p class="muted">
+      Classical PoW hides entropy inside hash functions. VDW externalizes entropy into
+      <strong>deterministic data transformations</strong> (e.g., sorting, permutation, memory walks)
+      that are globally verifiable yet computationally expensive to shortcut.
+    </p>
+  </div>  <div class="card">
+    <h2>Why Sorting?</h2>
+    <p class="muted">
+      Sorting is a lower-bound-known problem. Any correct output implies a minimum amount
+      of comparison and memory access. This makes sorting an ideal candidate for
+      <strong>verifiable work</strong> when embedded into a consensus protocol.
+    </p>
+  </div>  <div class="card">
+    <h2>Status</h2>
+    <p class="muted">
+      This repository documents the original conceptual proposal of VDW.
+      It is <strong>not a finished blockchain</strong>, but a public timestamped disclosure
+      intended for research, discussion, and attribution.
+    </p>
+  </div>
+</section><footer>
+  <p>© 2026 — VDW Proposal by Shobikhul Irfan</p>
+  <p class="muted">Published as a public technical disclosure. No rights waived.</p>
+</footer></body>
+      </html>
